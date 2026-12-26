@@ -5,7 +5,7 @@ symobls = ['%','#','$','@','&','*']
 n_letters=int(input("How many letters would you like?\n"))
 n_numbers=int(input("How many numbers would you like?\n"))
 n_symobls=int(input("How many symobls would you like?\n"))
-password_list=""
+password_list = ""
 for i in range(1,n_letters+1):
     char = random.choice(letters)
     password_list += char
@@ -15,6 +15,6 @@ for i in range(1,n_numbers+1):
     password_list += number
 
 for i in range(1,n_symobls+1):
-    symobl = random.choice(symobls)
-    password_list += symobl
-    print(password_list)
+    symobls = random.choice(symobls)
+    password_list += symobls
+print(password_list)
